@@ -1,0 +1,10 @@
+# Program Menghitung Total Pembelian Bensin
+harga_per_liter = float(input("Masukkan harga bensin per liter: "))
+jumlah_liter = float(input("Masukkan jumlah liter bensin yang dibeli: "))
+
+total = harga_per_liter * jumlah_liter
+
+print("\n===== STRUK PEMBELIAN BENSIN =====")
+print(f"Harga per liter  : Rp {harga_per_liter:,.2f}")
+print(f"Jumlah liter     : {jumlah_liter:,.2f} L")
+print(f"Total yang harus dibayar : Rp {total:,.2f}")
